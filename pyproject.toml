@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aisecops-interceptor"
-version = "0.6.0"
+dynamic = ["version"]
 description = "Runtime security interceptor for AI agents"
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
@@ -57,6 +57,9 @@ aisecops-replay = "aisecops_interceptor.replay.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["aisecops_interceptor*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "aisecops_interceptor.__version__" }
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
