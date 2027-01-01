@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+### Fixed
+
+- Align the Python distribution and API versions with the existing v1.0.0 release; use a single package version source to prevent metadata drift.
+
 ### Added
 
 - Replay trace listing API for future replay UI.
